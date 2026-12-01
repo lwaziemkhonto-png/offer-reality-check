@@ -1,0 +1,104 @@
+{
+  "schema_version": "1.0.0",
+  "tax_year": 2027,
+  "effective_from": "2026-03-01",
+  "effective_to": "2027-02-28",
+  "period_label": "2027 Tax Year (1 March 2026 – 28 February 2027)",
+  "jurisdiction": "ZA",
+  "currency": "ZAR",
+  "sources": [
+    {
+      "authority": "South African Revenue Service (SARS)",
+      "title": "Rates of Tax for Individuals — 2027 Tax Year (1 March 2026 – 28 February 2027)",
+      "url": "https://www.sars.gov.za/tax-rates/income-tax/rates-of-tax-for-individuals/",
+      "verified_date": "2026-11-30"
+    },
+    {
+      "authority": "South African Revenue Service (SARS)",
+      "title": "Medical Tax Credits (Section 6A) — 2026/2027",
+      "url": "https://www.sars.gov.za/types-of-tax/personal-income-tax/medical-credits/",
+      "verified_date": "2026-11-30"
+    },
+    {
+      "authority": "Department of Employment and Labour / SARS",
+      "title": "Unemployment Insurance Contributions Act — Monthly Earnings Ceiling",
+      "url": "https://www.sars.gov.za/types-of-tax/unemployment-insurance-fund/",
+      "verified_date": "2026-11-30"
+    }
+  ],
+  "brackets": [
+    {
+      "min_taxable": "0",
+      "max_taxable": "245100",
+      "base_tax": "0",
+      "marginal_rate": "0.18",
+      "excess_over": "0"
+    },
+    {
+      "min_taxable": "245101",
+      "max_taxable": "383100",
+      "base_tax": "44118",
+      "marginal_rate": "0.26",
+      "excess_over": "245100"
+    },
+    {
+      "min_taxable": "383101",
+      "max_taxable": "530200",
+      "base_tax": "79998",
+      "marginal_rate": "0.31",
+      "excess_over": "383100"
+    },
+    {
+      "min_taxable": "530201",
+      "max_taxable": "695800",
+      "base_tax": "125599",
+      "marginal_rate": "0.36",
+      "excess_over": "530200"
+    },
+    {
+      "min_taxable": "695801",
+      "max_taxable": "887000",
+      "base_tax": "185215",
+      "marginal_rate": "0.39",
+      "excess_over": "695800"
+    },
+    {
+      "min_taxable": "887001",
+      "max_taxable": "1878600",
+      "base_tax": "259783",
+      "marginal_rate": "0.41",
+      "excess_over": "887000"
+    },
+    {
+      "min_taxable": "1878601",
+      "max_taxable": null,
+      "base_tax": "666339",
+      "marginal_rate": "0.45",
+      "excess_over": "1878600"
+    }
+  ],
+  "rebates": {
+    "primary": "17820",
+    "secondary_65_plus": "9765",
+    "tertiary_75_plus": "3249"
+  },
+  "thresholds": {
+    "under_65": "99000",
+    "age_65_to_74": "153250",
+    "age_75_plus": "171300"
+  },
+  "medical_tax_credits_s6a_monthly": {
+    "main_member": "376",
+    "first_dependant": "376",
+    "additional_dependant": "254"
+  },
+  "retirement_deduction_s11f": {
+    "max_remuneration_rate": "0.275",
+    "annual_cap": "430000"
+  },
+  "uif": {
+    "employee_rate": "0.01",
+    "monthly_earnings_ceiling": "17712.00",
+    "max_monthly_employee_contribution": "177.12"
+  }
+}

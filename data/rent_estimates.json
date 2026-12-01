@@ -1,0 +1,195 @@
+{
+  "schema_version": "1.0.0",
+  "region": "Greater Johannesburg, Gauteng, South Africa",
+  "currency": "ZAR",
+  "affordability_guidelines": {
+    "comfortable_max_pct": "25.0",
+    "recommended_max_pct": "30.0",
+    "stretched_max_pct": "40.0"
+  },
+  "provincial_reference": {
+    "gauteng_average_monthly_rent": "9646.00",
+    "national_average_monthly_rent": "9715.00",
+    "source_name": "PayProp Rental Index Q2 2026",
+    "source_url": "https://www.payprop.com/south-africa/rental-index",
+    "retrieved_date": "2026-11-30"
+  },
+  "unit_types": {
+    "studio": {
+      "label": "Bachelor / Studio",
+      "description": "Open-plan bachelor or compact studio apartment in a sectional-title complex."
+    },
+    "one_bed": {
+      "label": "1-Bedroom Apartment",
+      "description": "Standard 1-bedroom, 1-bathroom sectional-title apartment."
+    },
+    "two_bed": {
+      "label": "2-Bedroom Apartment",
+      "description": "Standard 2-bedroom apartment or simplex in a secure complex."
+    }
+  },
+  "areas": {
+    "sandton": {
+      "name": "Sandton",
+      "corridor": "Northern Suburbs / Financial District (Morningside, Rivonia, Sandown)",
+      "rents_monthly": {
+        "studio": "7500.00",
+        "one_bed": "10750.00",
+        "two_bed": "15000.00"
+      },
+      "published_ranges_monthly": {
+        "studio": { "min": "6500.00", "max": "9000.00" },
+        "one_bed": { "min": "7500.00", "max": "14000.00" },
+        "two_bed": { "min": "12000.00", "max": "25000.00" }
+      },
+      "source_name": "Property24 Sandton Rental Market Listings & Suburb Trends",
+      "source_url": "https://www.property24.com/for-rent/sandton/gauteng/109",
+      "retrieved_date": "2026-11-30",
+      "notes": "Outer pockets (Rivonia/Paulshof) start near R6,500–R7,500; Sandton Central & Hyde Park luxury towers exceed R14,000–R25,000."
+    },
+    "rosebank": {
+      "name": "Rosebank",
+      "corridor": "Parks & Gautrain Urban Core (Rosebank, Parkwood fringe)",
+      "rents_monthly": {
+        "studio": "8400.00",
+        "one_bed": "10450.00",
+        "two_bed": "20000.00"
+      },
+      "published_ranges_monthly": {
+        "studio": { "min": "7500.00", "max": "9500.00" },
+        "one_bed": { "min": "8400.00", "max": "14000.00" },
+        "two_bed": { "min": "18000.00", "max": "28000.00" }
+      },
+      "source_name": "Property24 Rosebank Rental Listings & Suburb Trends",
+      "source_url": "https://www.property24.com/for-rent/rosebank/johannesburg/gauteng/5904",
+      "retrieved_date": "2026-11-30",
+      "notes": "Walkable Gautrain precinct with dense modern sectional-title developments; standard 1-beds cluster between R8,400 and R12,500."
+    },
+    "bryanston": {
+      "name": "Bryanston",
+      "corridor": "Northern Suburbs Corporate & Lifestyle Belt",
+      "rents_monthly": {
+        "studio": "7500.00",
+        "one_bed": "9250.00",
+        "two_bed": "13500.00"
+      },
+      "published_ranges_monthly": {
+        "studio": { "min": "6800.00", "max": "8500.00" },
+        "one_bed": { "min": "7500.00", "max": "11000.00" },
+        "two_bed": { "min": "11000.00", "max": "16000.00" }
+      },
+      "source_name": "Property24 Bryanston Rental Listings & Market Overview",
+      "source_url": "https://www.property24.com/for-rent/bryanston/sandton/gauteng/5199",
+      "retrieved_date": "2026-11-30",
+      "notes": "Strong demand for complexes with backup solar/inverter infrastructure."
+    },
+    "bedfordview": {
+      "name": "Bedfordview",
+      "corridor": "Eastern Enclave / Gillooly's Interchange",
+      "rents_monthly": {
+        "studio": "6500.00",
+        "one_bed": "8750.00",
+        "two_bed": "15000.00"
+      },
+      "published_ranges_monthly": {
+        "studio": { "min": "6000.00", "max": "7500.00" },
+        "one_bed": { "min": "6500.00", "max": "11000.00" },
+        "two_bed": { "min": "12000.00", "max": "18000.00" }
+      },
+      "source_name": "Private Property Bedfordview Rental Listings & Market Guide",
+      "source_url": "https://www.privateproperty.co.za/to-rent/gauteng/east-rand/bedfordview/46",
+      "retrieved_date": "2026-11-30",
+      "notes": "Established eastern node near OR Tambo & N3/R24 corridors with larger apartment floorplates."
+    },
+    "fourways": {
+      "name": "Fourways",
+      "corridor": "Northern Lifestyle Estates (Fourways, Lonehill, Douglasdale)",
+      "rents_monthly": {
+        "studio": "5000.00",
+        "one_bed": "8000.00",
+        "two_bed": "10750.00"
+      },
+      "published_ranges_monthly": {
+        "studio": { "min": "4500.00", "max": "5500.00" },
+        "one_bed": { "min": "6500.00", "max": "9500.00" },
+        "two_bed": { "min": "8500.00", "max": "14000.00" }
+      },
+      "source_name": "Property24 Fourways Rental Listings & Suburb Trends",
+      "source_url": "https://www.property24.com/for-rent/fourways/sandton/gauteng/5215",
+      "retrieved_date": "2026-11-30",
+      "notes": "0.5-bed studios start at R4,500–R5,500; standard 1-beds in secure estates average R7,500–R8,500 and 2-beds R9,500–R12,000."
+    },
+    "midrand": {
+      "name": "Midrand",
+      "corridor": "N1 Central Commuter Belt (Waterfall, Carlswald, Halfway Gardens)",
+      "rents_monthly": {
+        "studio": "5500.00",
+        "one_bed": "7150.00",
+        "two_bed": "9250.00"
+      },
+      "published_ranges_monthly": {
+        "studio": { "min": "5000.00", "max": "6000.00" },
+        "one_bed": { "min": "6000.00", "max": "8300.00" },
+        "two_bed": { "min": "8000.00", "max": "11500.00" }
+      },
+      "source_name": "Property24 Midrand Rental Listings & Suburb Trends",
+      "source_url": "https://www.property24.com/for-rent/midrand/gauteng/105",
+      "retrieved_date": "2026-11-30",
+      "notes": "High-supply lifestyle estates positioned centrally between Johannesburg and Pretoria."
+    },
+    "braamfontein": {
+      "name": "Braamfontein",
+      "corridor": "Inner-City & Civic/University Precinct",
+      "rents_monthly": {
+        "studio": "5250.00",
+        "one_bed": "7250.00",
+        "two_bed": "9500.00"
+      },
+      "published_ranges_monthly": {
+        "studio": { "min": "4000.00", "max": "6500.00" },
+        "one_bed": { "min": "6000.00", "max": "8500.00" },
+        "two_bed": { "min": "8500.00", "max": "11000.00" }
+      },
+      "source_name": "Property24 Braamfontein Rental Listings & Suburb Trends",
+      "source_url": "https://www.property24.com/for-rent/braamfontein/johannesburg/gauteng/5833",
+      "retrieved_date": "2026-11-30",
+      "notes": "Popular inner-city node for graduates and young professionals near Park Station, Wits, and major bank headquarters."
+    },
+    "randburg": {
+      "name": "Randburg",
+      "corridor": "North-West Commuter Suburbs (Ferndale, Blairgowrie, Northwold)",
+      "rents_monthly": {
+        "studio": "5200.00",
+        "one_bed": "6500.00",
+        "two_bed": "8500.00"
+      },
+      "published_ranges_monthly": {
+        "studio": { "min": "4500.00", "max": "5800.00" },
+        "one_bed": { "min": "5500.00", "max": "8000.00" },
+        "two_bed": { "min": "7500.00", "max": "12000.00" }
+      },
+      "source_name": "Property24 Randburg Rental Listings & Suburb Trends",
+      "source_url": "https://www.property24.com/for-rent/randburg/gauteng/103",
+      "retrieved_date": "2026-11-30",
+      "notes": "Value-focused northern commuter node; Ferndale 1-beds average R6,000–R6,500 and standard 2-beds R8,000–R9,000."
+    },
+    "roodepoort": {
+      "name": "Roodepoort",
+      "corridor": "West Rand Suburban Belt (Wilgeheuwel, Little Falls, Florida)",
+      "rents_monthly": {
+        "studio": "4800.00",
+        "one_bed": "5750.00",
+        "two_bed": "8750.00"
+      },
+      "published_ranges_monthly": {
+        "studio": { "min": "4500.00", "max": "5500.00" },
+        "one_bed": { "min": "4500.00", "max": "7000.00" },
+        "two_bed": { "min": "7000.00", "max": "10500.00" }
+      },
+      "source_name": "Property24 Roodepoort Rental Listings & Suburb Trends",
+      "source_url": "https://www.property24.com/for-rent/roodepoort/gauteng/104",
+      "retrieved_date": "2026-11-30",
+      "notes": "Accessible West Rand sectional-title complexes and townhouses offering generous floor area per Rand."
+    }
+  }
+}
